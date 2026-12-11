@@ -7,6 +7,12 @@
 | *Catégorie* | *Titre du blog* 
 
 
+| IA | link:https://community.netapp.com/community/discussion/468645/secure-data-access-for-ai-agents-the-data-layer-is-the-last-line-of-defense#latest["Accès sécurisé aux données pour les agents d’IA : la couche de données est le dernier rempart"] 
+
+
+| IA | link:https://community.netapp.com/community/discussion/468644/one-copy-of-the-data-many-engines-what-we-learned-running-starburst-on-storagegrid["Une seule copie des données, plusieurs moteurs : les enseignements tirés de l’exécution de Starburst sur StorageGRID"] 
+
+
 | IA | link:https://community.netapp.com/community/discussion/468506/netapp-onehouse-unifying-data-from-bi-to-ai-across-datacenters-hyperscalers-and-neoclouds["NetApp OneHouse: Unification des données de la BI à l’IA dans les datacenters, les hyperscalers et les NeoClouds"] 
 
 

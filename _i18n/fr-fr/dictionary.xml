@@ -198,4 +198,8 @@
   <block id="cc861d83ff962c85f5b6cb9e959ab5b8" category="cell"><block ref="0d7f9b14ca5df4eb5cad8b45281aebea" category="inline-link-macro-rx"></block></block>
   <block id="2aef4c1ae01f35f5102050c2ad9669a6" category="inline-link-macro">NetApp OneHouse: Unification des données de la BI à l’IA dans les datacenters, les hyperscalers et les NeoClouds</block>
   <block id="1b79097ab74638ff48e532b2add2ff3a" category="cell"><block ref="1b79097ab74638ff48e532b2add2ff3a" category="inline-link-macro-rx"></block></block>
+  <block id="68c51e89b874443c8887a329f58214a3" category="inline-link-macro">Accès sécurisé aux données pour les agents d’IA : la couche de données est le dernier rempart</block>
+  <block id="16f30a482aa3c7663e6d0e7ec072028d" category="cell"><block ref="16f30a482aa3c7663e6d0e7ec072028d" category="inline-link-macro-rx"></block></block>
+  <block id="4bce468171ae5f0745fbb61e00aa3d0c" category="inline-link-macro">Une seule copie des données, plusieurs moteurs : les enseignements tirés de l’exécution de Starburst sur StorageGRID</block>
+  <block id="6065547f0dacb50a7eb307abb73bf4b9" category="cell"><block ref="6065547f0dacb50a7eb307abb73bf4b9" category="inline-link-macro-rx"></block></block>
 </blocks>
